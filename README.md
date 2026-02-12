@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey! I’m a web developer who loves creating intuitive and responsive websites. I’m always experimenting with new tools, improving my skills, and working on fun side projects. Feel free to explore my work!<br>
+Hey! I’m a front-end developer who loves creating intuitive and responsive websites. I’m always experimenting with new tools, improving my skills, and working on fun side projects. Feel free to explore my work!<br>
 
 
 ## 🌐 Socials:
