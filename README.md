@@ -1,5 +1,7 @@
 # 💫 About Me:
-Hey! I’m a front-end developer who loves creating intuitive and responsive websites. I’m always experimenting with new tools, improving my skills, and working on fun side projects. Feel free to explore my work!<br>
+Hey! I’m a backend developer passionate about building web applications and REST APIs using ASP.NET Core and C#. I enjoy learning new technologies, solving problems, and improving my development skills through real-world projects.
+
+Currently, I’m focused on backend development with ASP.NET Core, Entity Framework Core, SQL Server, and Clean Architecture.<br>
 
 
 ## 🌐 Socials:
